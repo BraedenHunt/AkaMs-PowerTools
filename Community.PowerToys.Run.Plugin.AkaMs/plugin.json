@@ -1,0 +1,14 @@
+{
+  "ID": "9E24453B294043FBB0A1766710DC41F3",
+  "ActionKeyword": "aka",
+  "IsGlobal": true,
+  "Name": "AkaMs",
+  "Author": "Braeden Hunt",
+  "Version": "0.86.0",
+  "Language": "csharp",
+  "Website": "",
+  "ExecuteFileName": "Community.PowerToys.Run.Plugin.AkaMs.dll",
+  "IcoPathDark": "Images\\akams.dark.png",
+  "IcoPathLight": "Images\\akams.light.png",
+  "DynamicLoading": false
+}
